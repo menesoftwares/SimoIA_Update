@@ -1,8 +1,8 @@
 {
-  "versao": "1.0.0.75",
-  "data": "27/11/2026",
-  "arquivo": "SimoIA_1.0.0.75.zip",
-  "tamanho": 605685,
-  "sha256": "9a843a48135e2f20b136f4b37587df2c8957ab112005f392d67c84ab2a411423",
-  "novidades": "### Pesquisas: ranking de produtos\n- Agora dá para pedir \"ranking de produtos do vendedor 369 de 01/01/2026 a 31/10/2026\": a resposta lista os produtos **vendidos (positivados)** no período, do maior para o menor.\n- Sem dizer a medida, o ranking sai pelo **valor líquido**. Também dá para pedir por **peso líquido**, **peso bruto**, **quantidade** ou **valor bruto**: \"ranking de produtos do vendedor 369 em peso líquido\".\n\n### Pesquisas: o sistema confirma quando falta o assunto\n- Quando a pergunta não diz de qual relatório é (por exemplo, só \"ranking de produtos…\"), o sistema pergunta antes **\"Estamos falando de vendas?\"**, com o botão **Sim** e os outros relatórios.\n- A escolha fica guardada: nas próximas perguntas parecidas, o sistema já entende sozinho e avisa."
+  "versao": "1.0.0.76",
+  "data": "28/11/2026",
+  "arquivo": "SimoIA_1.0.0.76.zip",
+  "tamanho": 606451,
+  "sha256": "fb9744cc35b2ee1ad4731293a830060b6e505d203c27593e2a03889a30e2d9be",
+  "novidades": "### Baixar dados (Excel) sem erro na primeira vez\n- Antes, a primeira vez que se clicava em **Baixar dados** às vezes dava erro e só a segunda funcionava. Isso acontecia quando o banco demorava mais de um minuto para montar a planilha.\n- Agora, quando o Excel demora, a tela mostra **\"Gerando o Excel… (N s; o banco está demorando, aguarde)\"** e baixa o arquivo assim que ele fica pronto.\n- O mesmo vale para o **e-mail com a planilha** e para o anexo do **Compartilhar**."
 }
