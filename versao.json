@@ -1,8 +1,8 @@
 {
-  "versao": "1.0.0.76",
-  "data": "28/11/2026",
-  "arquivo": "SimoIA_1.0.0.76.zip",
-  "tamanho": 606451,
-  "sha256": "fb9744cc35b2ee1ad4731293a830060b6e505d203c27593e2a03889a30e2d9be",
-  "novidades": "### Baixar dados (Excel) sem erro na primeira vez\n- Antes, a primeira vez que se clicava em **Baixar dados** às vezes dava erro e só a segunda funcionava. Isso acontecia quando o banco demorava mais de um minuto para montar a planilha.\n- Agora, quando o Excel demora, a tela mostra **\"Gerando o Excel… (N s; o banco está demorando, aguarde)\"** e baixa o arquivo assim que ele fica pronto.\n- O mesmo vale para o **e-mail com a planilha** e para o anexo do **Compartilhar**."
+  "versao": "1.0.0.77",
+  "data": "02/12/2026",
+  "arquivo": "SimoIA_1.0.0.77.zip",
+  "tamanho": 606764,
+  "sha256": "121f1739afc6c748abaf946b9d4cb345659c5a33ebd1fa6e85c80e5825bdf828",
+  "novidades": "### Simulador: achar o cliente pelo CNPJ, cidade ou UF\n- O campo **Cliente** agora também encontra pelo **CNPJ** (com ou sem pontos, barra e traço, ou só um pedaço dele), pela **cidade** e pela **UF**, além do código, nome e fantasia.\n- Dá para juntar palavras: \"mercado curitiba\" ou \"atacado pr\" mostram só os clientes que têm todas elas."
 }
