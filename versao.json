@@ -1,8 +1,8 @@
 {
-  "versao": "1.0.0.77",
-  "data": "02/12/2026",
-  "arquivo": "SimoIA_1.0.0.77.zip",
-  "tamanho": 606764,
-  "sha256": "121f1739afc6c748abaf946b9d4cb345659c5a33ebd1fa6e85c80e5825bdf828",
-  "novidades": "### Simulador: achar o cliente pelo CNPJ, cidade ou UF\n- O campo **Cliente** agora também encontra pelo **CNPJ** (com ou sem pontos, barra e traço, ou só um pedaço dele), pela **cidade** e pela **UF**, além do código, nome e fantasia.\n- Dá para juntar palavras: \"mercado curitiba\" ou \"atacado pr\" mostram só os clientes que têm todas elas."
+  "versao": "1.0.0.78",
+  "data": "03/12/2026",
+  "arquivo": "SimoIA_1.0.0.78.zip",
+  "tamanho": 607305,
+  "sha256": "1aa11ef1937b6aa9d09e27d0757419cba228b5af61e24fb65b9f2c9abc5fcc76",
+  "novidades": "### Mais segurança nas telas\n- Nomes vindos do banco com aspas (ex.: **TUBO 3/4\"**) agora aparecem certos no painel **Hoje** e não interferem na tela.\n- O **mapa** de clientes passou a conferir a biblioteca que baixa da internet: se ela tiver sido alterada, o mapa não abre, e o resto do sistema segue normal."
 }
