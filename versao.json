@@ -1,8 +1,8 @@
 {
-  "versao": "1.0.0.78",
+  "versao": "1.0.0.79",
   "data": "03/12/2026",
-  "arquivo": "SimoIA_1.0.0.78.zip",
-  "tamanho": 607305,
-  "sha256": "1aa11ef1937b6aa9d09e27d0757419cba228b5af61e24fb65b9f2c9abc5fcc76",
-  "novidades": "### Mais segurança nas telas\n- Nomes vindos do banco com aspas (ex.: **TUBO 3/4\"**) agora aparecem certos no painel **Hoje** e não interferem na tela.\n- O **mapa** de clientes passou a conferir a biblioteca que baixa da internet: se ela tiver sido alterada, o mapa não abre, e o resto do sistema segue normal."
+  "arquivo": "SimoIA_1.0.0.79.zip",
+  "tamanho": 616098,
+  "sha256": "691bd58c9dba8d5fa4da15d6a50246aed7b8ec3a611beb3bbe7ec23ab57bf75c",
+  "novidades": "### Endereço do sistema na guia Gerais\n- A **Gestão › Gerais** ganhou o campo **Endereço do sistema** (com o botão **Usar o endereço desta página**). Ele vai nos links dos e-mails, como o do **Esqueci minha senha**, e é o endereço em que a **digital/rosto** funciona.\n- **Depois de atualizar, confira este campo:** vazio, a digital/rosto não funciona e os e-mails saem sem link.\n- O campo saiu da Conf. interna; quem já tinha preenchido lá não precisa fazer nada, o valor foi levado para a Gerais.\n\n### Gestão abre sempre na guia Gerais\n- Ao entrar na Gestão, a primeira guia, **Gerais**, é a que abre.\n\n### Licença de uso\n- O sistema passa a ter uma licença mensal, liberada pelo fornecedor. Os módulos (**Pesquisas**, **Simulador** e **Coletor**) aparecem conforme a licença da empresa.\n- Se a licença vencer, o sistema mostra o aviso **\"licença vencida, fale com o fornecedor do sistema\"** e o acesso fica bloqueado até a renovação."
 }
