@@ -1,8 +1,8 @@
 {
-  "versao": "1.0.0.79",
+  "versao": "1.0.0.80",
   "data": "03/12/2026",
-  "arquivo": "SimoIA_1.0.0.79.zip",
-  "tamanho": 616098,
-  "sha256": "691bd58c9dba8d5fa4da15d6a50246aed7b8ec3a611beb3bbe7ec23ab57bf75c",
-  "novidades": "### Endereço do sistema na guia Gerais\n- A **Gestão › Gerais** ganhou o campo **Endereço do sistema** (com o botão **Usar o endereço desta página**). Ele vai nos links dos e-mails, como o do **Esqueci minha senha**, e é o endereço em que a **digital/rosto** funciona.\n- **Depois de atualizar, confira este campo:** vazio, a digital/rosto não funciona e os e-mails saem sem link.\n- O campo saiu da Conf. interna; quem já tinha preenchido lá não precisa fazer nada, o valor foi levado para a Gerais.\n\n### Gestão abre sempre na guia Gerais\n- Ao entrar na Gestão, a primeira guia, **Gerais**, é a que abre.\n\n### Licença de uso\n- O sistema passa a ter uma licença mensal, liberada pelo fornecedor. Os módulos (**Pesquisas**, **Simulador** e **Coletor**) aparecem conforme a licença da empresa.\n- Se a licença vencer, o sistema mostra o aviso **\"licença vencida, fale com o fornecedor do sistema\"** e o acesso fica bloqueado até a renovação."
+  "arquivo": "SimoIA_1.0.0.80.zip",
+  "tamanho": 616380,
+  "sha256": "4984093d9f6bebe6c1785a9060cfe4a73fb3316774486436765109066a9c7400",
+  "novidades": "### Simulador: tributos também para itens sem preço\n- Itens sem preço na tabela agora também têm os tributos calculados, como os demais. Ao digitar o preço à mão, o cálculo aparece na hora, sem precisar calcular os tributos de novo.\n- Kits sem preço têm os tributos calculados assim que o preço for digitado."
 }
