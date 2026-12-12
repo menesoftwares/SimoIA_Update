@@ -1,8 +1,8 @@
 {
-  "versao": "1.0.0.82",
+  "versao": "1.0.0.83",
   "data": "11/12/2026",
-  "arquivo": "SimoIA_1.0.0.82.zip",
-  "tamanho": 620701,
-  "sha256": "9f1311c33e94301a6fbba4566d0c059bd4a6426ec0fbd5940622fe2860649d52",
-  "novidades": "### Pesquisas: comparar qualquer período\n- Agora dá para comparar anos, semestres, quadrimestres, trimestres, bimestres, meses, semanas e dias. Exemplos: \"vendas do vendedor 411 deste mês comparando com o mesmo mês do ano passado\", \"este trimestre comparado com o trimestre passado\", \"dezembro de 2025 e 2026\", \"esta semana x semana passada\", \"hoje comparado com ontem\", \"compare os últimos 6 meses\".\n- Quando o período atual ainda não terminou, a comparação também mostra os mesmos dias dos períodos anteriores, que é a forma mais justa.\n- Palavras como \"deste\", \"mesmo\" e \"comparando\" não são mais confundidas com o nome ou código de um filtro (ex.: vendedor \"411 deste\").\n\n### Aprendizado diário mais completo\n- A lista diária de perguntas para avaliar passa a trazer também as respostas que talvez foram entendidas errado.\n- O sistema aprende sozinho, a partir das perguntas reescritas, as palavras que encerram um filtro, e passa a entender melhor a cada dia."
+  "arquivo": "SimoIA_1.0.0.83.zip",
+  "tamanho": 620833,
+  "sha256": "e9ec705596b0f000025f38f3db79ecbf285a07d714d775f7363c37e55b6b1827",
+  "novidades": "### Pesquisas: menos perguntas para quem tem um relatório só\n- Quando a pergunta não diz de qual relatório é e o usuário tem apenas um relatório liberado, o sistema pesquisa direto nele, sem perguntar \"Sobre qual relatório é a pergunta?\".\n- Com dois ou mais relatórios liberados, continua perguntando, a não ser que o aprendizado já saiba qual é."
 }
