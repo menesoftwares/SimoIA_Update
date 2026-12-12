@@ -1,8 +1,8 @@
 {
-  "versao": "1.0.0.81",
+  "versao": "1.0.0.82",
   "data": "11/12/2026",
-  "arquivo": "SimoIA_1.0.0.81.zip",
-  "tamanho": 616793,
-  "sha256": "c34f929298fca5177745806528fdb6def43d140e373ae2f92d9d3c08351434f7",
-  "novidades": "### Simulador: tributos de itens sem preço mais precisos\n- Itens sem preço na tabela agora recebem os tributos corretos (ICMS, ST, IBS/CBS) logo ao calcular. Ao digitar o preço à mão, o cálculo aparece na hora.\n- Kits também: digitar o preço não pede mais para calcular os tributos de novo.\n\n### Simulador: abrir ou fechar os tributos de todos os itens\n- No cabeçalho da tabela de itens há um botão (+) que abre os tributos de todos os itens de uma vez; com todos abertos ele vira (−) e fecha todos."
+  "arquivo": "SimoIA_1.0.0.82.zip",
+  "tamanho": 620701,
+  "sha256": "9f1311c33e94301a6fbba4566d0c059bd4a6426ec0fbd5940622fe2860649d52",
+  "novidades": "### Pesquisas: comparar qualquer período\n- Agora dá para comparar anos, semestres, quadrimestres, trimestres, bimestres, meses, semanas e dias. Exemplos: \"vendas do vendedor 411 deste mês comparando com o mesmo mês do ano passado\", \"este trimestre comparado com o trimestre passado\", \"dezembro de 2025 e 2026\", \"esta semana x semana passada\", \"hoje comparado com ontem\", \"compare os últimos 6 meses\".\n- Quando o período atual ainda não terminou, a comparação também mostra os mesmos dias dos períodos anteriores, que é a forma mais justa.\n- Palavras como \"deste\", \"mesmo\" e \"comparando\" não são mais confundidas com o nome ou código de um filtro (ex.: vendedor \"411 deste\").\n\n### Aprendizado diário mais completo\n- A lista diária de perguntas para avaliar passa a trazer também as respostas que talvez foram entendidas errado.\n- O sistema aprende sozinho, a partir das perguntas reescritas, as palavras que encerram um filtro, e passa a entender melhor a cada dia."
 }
