@@ -1,8 +1,8 @@
 {
-  "versao": "1.0.0.80",
-  "data": "03/12/2026",
-  "arquivo": "SimoIA_1.0.0.80.zip",
-  "tamanho": 616380,
-  "sha256": "4984093d9f6bebe6c1785a9060cfe4a73fb3316774486436765109066a9c7400",
-  "novidades": "### Simulador: tributos também para itens sem preço\n- Itens sem preço na tabela agora também têm os tributos calculados, como os demais. Ao digitar o preço à mão, o cálculo aparece na hora, sem precisar calcular os tributos de novo.\n- Kits sem preço têm os tributos calculados assim que o preço for digitado."
+  "versao": "1.0.0.81",
+  "data": "11/12/2026",
+  "arquivo": "SimoIA_1.0.0.81.zip",
+  "tamanho": 616793,
+  "sha256": "c34f929298fca5177745806528fdb6def43d140e373ae2f92d9d3c08351434f7",
+  "novidades": "### Simulador: tributos de itens sem preço mais precisos\n- Itens sem preço na tabela agora recebem os tributos corretos (ICMS, ST, IBS/CBS) logo ao calcular. Ao digitar o preço à mão, o cálculo aparece na hora.\n- Kits também: digitar o preço não pede mais para calcular os tributos de novo.\n\n### Simulador: abrir ou fechar os tributos de todos os itens\n- No cabeçalho da tabela de itens há um botão (+) que abre os tributos de todos os itens de uma vez; com todos abertos ele vira (−) e fecha todos."
 }
