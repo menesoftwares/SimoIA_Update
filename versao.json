@@ -1,8 +1,8 @@
 {
-  "versao": "1.0.0.83",
-  "data": "11/12/2026",
-  "arquivo": "SimoIA_1.0.0.83.zip",
-  "tamanho": 620833,
-  "sha256": "e9ec705596b0f000025f38f3db79ecbf285a07d714d775f7363c37e55b6b1827",
-  "novidades": "### Pesquisas: menos perguntas para quem tem um relatório só\n- Quando a pergunta não diz de qual relatório é e o usuário tem apenas um relatório liberado, o sistema pesquisa direto nele, sem perguntar \"Sobre qual relatório é a pergunta?\".\n- Com dois ou mais relatórios liberados, continua perguntando, a não ser que o aprendizado já saiba qual é."
+  "versao": "1.0.0.84",
+  "data": "16/12/2026",
+  "arquivo": "SimoIA_1.0.0.84.zip",
+  "tamanho": 623303,
+  "sha256": "d76108f1807049027c2f160f8b5425c4213191b96126e85947c44522348a3849",
+  "novidades": "### Simulador: data das regras de tributação\n- Novo campo \"Data das regras\" no quadro Tributos, embaixo da chave Online (no celular, ao lado da chave). Ele diz em que dia o sistema busca as regras de imposto: já vem com a data de hoje e pode ser trocado para simular com as regras de outro dia.\n- Ao trocar a data, os impostos de todos os produtos são buscados de novo. Com a chave Online em Não, clique em \"Calcular tributos\". Apagar a data volta para hoje.\n- O campo só fica liberado quando a versão do banco do Wonder é maior que 827. A consulta dessa versão fica na Gestão, guia Simulador (SQL \"versao_db\")."
 }
