@@ -1,8 +1,8 @@
 {
-  "versao": "1.0.0.85",
-  "data": "23/12/2026",
-  "arquivo": "SimoIA_1.0.0.85.zip",
-  "tamanho": 624395,
-  "sha256": "c3c592572bfd7f7830377728010a50cf9d3a331861a99b5819025e9a5ee6d1fb",
-  "novidades": "### Aviso de \"Sistema em manutenção\" durante a atualização do banco\n- Enquanto o banco de dados do Wonder estiver sendo atualizado, as pesquisas, o Simulador e o Coletor ficam bloqueados e mostram o aviso \"Sistema em manutenção\". Assim ninguém consulta nem grava no meio da atualização.\n- Quando a atualização termina, o acesso volta sozinho em até 1 minuto. A Gestão continua liberada o tempo todo.\n- A verificação usa a consulta \"versao_db\" da Gestão, guia Simulador (coluna ETAPA)."
+  "versao": "1.0.0.86",
+  "data": "28/12/2026",
+  "arquivo": "SimoIA_1.0.0.86.zip",
+  "tamanho": 625939,
+  "sha256": "7d3feaf21b113bc544da4cc310b90299a457fe0fa31cefb0bdece0b3df8ffa13",
+  "novidades": "### Gestão › Desenv: histórico dos avisos de renovação\n- Novo balão \"Avisos enviados\", logo abaixo da situação da licença. Ele mostra quantos avisos já foram enviados no ciclo (ex.: \"1 de 5\") e, ao abrir, a lista dos últimos avisos: data e hora, assunto e, para cada canal, se foi aceito ou falhou, para quem foi e a resposta do servidor de e-mail.\n- \"Aceito\" quer dizer que o servidor de e-mail recebeu a mensagem. Se ela não chegar, confira o lixo eletrônico e a caixa do e-mail do sistema (avisos de devolução).\n- Corrigido: a data do \"Liberado até\" não aparecia na frase da situação da licença."
 }
